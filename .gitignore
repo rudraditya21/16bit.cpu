@@ -1,0 +1,15 @@
+# Build outputs
+*.o
+*.out
+*.exe
+16bit-cpu
+build/
+
+# macOS
+.DS_Store
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
